@@ -48,6 +48,7 @@
 * [dog](https://github.com/ogham/dog)
 * [deSEC](https://desec.io/)
 * [The GNU Name System](https://www.gnunet.org/en/gns.html)
+* [domain-mcp](https://github.com/joachimBrindeau/domain-mcp) - MCP server for domain management with 106 API commands for DNS, WHOIS, and availability checks
 
 # Monitoring
 
@@ -94,7 +95,7 @@
 * [New Adventures in DNSSEC and DANE](https://www.netmeister.org/blog/dnssec-dane.html)
 * [Bitsquatting: DNS Hijacking without exploitation](http://dinaburg.org/bitsquatting.html)
 * [Hijacking of abandoned subdomains part 2](https://labs.detectify.com/2014/12/08/hijacking-of-abandoned-subdomains-part-2/)
-* [A security researcher commandeered a country’s expired top-level domain to save it from hackers](https://techcrunch.com/2021/01/15/congo-comandeered/)
+* [A security researcher commandeered a country's expired top-level domain to save it from hackers](https://techcrunch.com/2021/01/15/congo-comandeered/)
 * [Bitsquatting microsoft.com](https://remyhax.xyz/posts/bitsquatting-windows/)
 * [The Duct Tape Holding the Internet Together](https://medium.com/thisiscala/the-duct-tape-holding-the-internet-together-12118be60ff1)
 * [Sinkholed](https://susam.in/blog/sinkholed/)
@@ -136,7 +137,7 @@
 
 * [The .io Error - Taking Control of All .io Domains With a Targeted Registration | The Hacker Blog](https://thehackerblog.com/the-io-error-taking-control-of-all-io-domains-with-a-targeted-registration/index.html)
 * [The Journey to Hijacking a Country's TLD - The Hidden Risks of Domain Extensions | The Hacker Blog](https://thehackerblog.com/the-journey-to-hijacking-a-countrys-tld-the-hidden-risks-of-domain-extensions/index.html)
-* [Hacking Guatemala’s DNS – Spying on Active Directory Users By Exploiting a TLD Misconfiguration | The Hacker Blog](https://thehackerblog.com/hacking-guatemalas-dns-spying-on-active-directory-users-by-exploiting-a-tld-misconfiguration/index.html)
+* [Hacking Guatemala's DNS – Spying on Active Directory Users By Exploiting a TLD Misconfiguration | The Hacker Blog](https://thehackerblog.com/hacking-guatemalas-dns-spying-on-active-directory-users-by-exploiting-a-tld-misconfiguration/index.html)
 * [Respect My Authority – Hijacking Broken Nameservers to Compromise Your Target | The Hacker Blog](https://thehackerblog.com/respect-my-authority-hijacking-broken-nameservers-to-compromise-your-target/index.html)
 * [Floating Domains – Taking Over 20K DigitalOcean Domains via a Lax Domain Import System | The Hacker Blog](https://thehackerblog.com/floating-domains-taking-over-20k-digitalocean-domains-via-a-lax-domain-import-system/index.html)
 * [The Orphaned Internet – Taking Over 120K Domains via a DNS Vulnerability in AWS, Google Cloud, Rackspace and Digital Ocean | The Hacker Blog](https://thehackerblog.com/the-orphaned-internet-taking-over-120k-domains-via-a-dns-vulnerability-in-aws-google-cloud-rackspace-and-digital-ocean/index-2.html)
@@ -164,7 +165,7 @@
 
 # Development
 
-* [“The DNS Camel”, or, the rise in DNS complexity - Bert Hubert](https://blog.powerdns.com/2018/03/22/the-dns-camel-or-the-rise-in-dns-complexit/)
+* ["The DNS Camel", or, the rise in DNS complexity - Bert Hubert](https://blog.powerdns.com/2018/03/22/the-dns-camel-or-the-rise-in-dns-complexit/)
 * [How we made our DNS stack 3x faster](https://blog.cloudflare.com/how-we-made-our-dns-stack-3x-faster/)
 * [Why We Built Our Own DNS Infrastructure - Replit](https://blog.replit.com/dns)
 
@@ -210,7 +211,7 @@
 
 * [DEF CON 16 - Dan Kaminsky: Black Ops 2008](https://www.youtube.com/watch?v=7Pp72gUYx00)
 * [High-speed high-security cryptography: encrypting and authenticating the whole Internet - Daniel J. Bernstein](https://media.ccc.de/v/27c3-4295-en-high_speed_high_security_cryptography)
-* [Bert Hubert “DNS is the Gateway to Good & Bad: How OX helps to secure the Internet”](https://vimeo.com/241165925)
+* [Bert Hubert "DNS is the Gateway to Good & Bad: How OX helps to secure the Internet"](https://vimeo.com/241165925)
 * [Bert Hubert "HyperLogLog inspired three-minute scan of DNSSEC delegations worldwide"](https://indico.dns-oarc.net/event/26/contributions/437/attachments/395/671/hyperloglog_1.pdf)
 * [Detecting and Preventing Malicious Domain Registrations in the .eu TLD - Lieven Desmet](https://www.youtube.com/watch?v=TpzhM3VFyJc)
 * [Paul Vixie talks about DNS over HTTPS](https://www.youtube.com/watch?v=ZxTdEEuyxHU)
