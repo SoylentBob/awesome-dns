@@ -247,6 +247,8 @@
 * [Dig web interface - online dns lookup tool](https://www.digwebinterface.com/)
 * [Nameserver Predelegation Check Webinterface](https://www.denic.de/service/tools/nast/)
 * [DNS Toys](https://www.dns.toys/)
+* [okitsok](https://github.com/coconut971/okitsok) - Domain availability checker using DNS signals (NS, SOA, A, AAAA). Local-first, standalone, JSON output.
+
 
 # Papers/Publications
 
