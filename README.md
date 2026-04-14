@@ -38,7 +38,6 @@
 * [octodns](https://github.com/github/octodns/)
 * [opendnssec](https://github.com/opendnssec/opendnssec)
 * [DNSCurve: Usable security for DNS](https://dnscurve.org/)
-* [denominator](https://github.com/Netflix/denominator)
 * [nmap dns-fuzz](https://nmap.org/nsedoc/scripts/dns-fuzz.html)
 * [Yeti DNS](https://yeti-dns.org/)
 * [NicTool](https://github.com/msimerson/NicTool)
